@@ -1,116 +1,98 @@
-<!-- ═══════════════════ SYSTEM BOOT ═══════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d0221,50:2d00f7,100:00f5d4&text=MD.%20AMINUL%20ISLAM%20RAKIB&fontColor=e0fbfc&fontSize=42&fontAlignY=36&desc=%E2%9F%A8%20AI%20Researcher%20%C2%B7%20Full-Stack%20Engineer%20%C2%B7%20Builder%20of%20Intelligent%20Systems%20%E2%9F%A9&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
-
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=2800&pause=700&color=00F5D4&center=true&vCenter=true&width=760&lines=%3E+INITIALIZING+NEURAL+INTERFACE...;%3E+Deep+Learning+for+Cybersecurity;%3E+Interpretable+ML+%C2%B7+Explainable+Predictions;%3E+Full-Stack+%7C+Next.js+%7C+MERN+%7C+Flutter;%3E+STATUS%3A+ONLINE+%E2%96%88" alt="Typing SVG"/></a>
-
-<a href="https://www.linkedin.com/in/aminulislamrakib3832"><img src="https://img.shields.io/badge/LINKEDIN-0d0221?style=for-the-badge&logo=linkedin&logoColor=00f5d4&labelColor=0d0221"/></a>
-<a href="https://aminulislamrakib-coral.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0d0221?style=for-the-badge&logo=vercel&logoColor=00f5d4&labelColor=0d0221"/></a>
-<a href="mailto:aminul.rakib22@gmail.com"><img src="https://img.shields.io/badge/TRANSMIT_SIGNAL-0d0221?style=for-the-badge&logo=gmail&logoColor=00f5d4&labelColor=0d0221"/></a>
-<img src="https://komarev.com/ghpvc/?username=rakib38324&label=VISITORS%20LOGGED&color=2d00f7&style=for-the-badge&labelColor=0d0221"/>
-
-</div>
+<img src="./assets/hero.svg" width="100%" alt="MD. Aminul Islam Rakib — AI Researcher · Full-Stack Engineer"/>
 
 <br/>
 
-## `◢ 01 // WHOAMI`
+<a href="https://aminulislamrakib-coral.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-04050d?style=for-the-badge&logo=vercel&logoColor=5ef2ff"/></a>
+<a href="https://www.linkedin.com/in/aminulislamrakib3832"><img src="https://img.shields.io/badge/LINKEDIN-04050d?style=for-the-badge&logo=linkedin&logoColor=5ef2ff"/></a>
+<a href="mailto:aminul.rakib22@gmail.com"><img src="https://img.shields.io/badge/CONTACT-04050d?style=for-the-badge&logo=gmail&logoColor=5ef2ff"/></a>
+<img src="https://komarev.com/ghpvc/?username=rakib38324&label=PROFILE%20VIEWS&color=5ef2ff&style=for-the-badge&labelColor=04050d"/>
 
-```ts
-const rakib = {
-  designation : "MSc (Research) in Artificial Intelligence — UNIMAS",
-  role        : ["Graduate Research Assistant @ Machine Learning Research Lab",
-                 "Lab Demonstrator — Software Engineering Lab (Flutter)",
-                 "Full-Stack Software Engineer"],
-  research    : ["Deep learning for cybersecurity", "Interpretable ML for predictive modeling"],
-  stack       : { web: "Next.js · React · Node · Express · MongoDB · Postgres",
-                  ai : "Python · PyTorch · scikit-learn · SHAP" },
-  mission     : "Make intelligent systems that are useful, secure — and explainable.",
-  status      : "🟢 open to research collaborations & PhD opportunities",
-};
-```
+</div>
 
-## `◢ 02 // ACTIVE MISSIONS`
+<img src="./assets/divider.svg" width="100%"/>
+
+### `⟢ 01` &nbsp;PROFILE
+
+I design **intelligent systems that are accurate, secure, and explainable**. My research at the
+**Machine Learning Research Lab, Universiti Malaysia Sarawak (UNIMAS)** sits at the intersection of
+**deep learning for cybersecurity** and **interpretable machine learning** — building models that not
+only make predictions, but show *why*. On the engineering side, I ship production-grade full-stack
+products end to end.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🛡️ Phishing Detection System
-AI-powered phishing detector with a URL feature-extraction pipeline and a real-time **Chrome extension** that flags threats before you click.
-
-`Deep Learning` `Cybersecurity` `Chrome Ext`
+**▸ RESEARCH**<br/>
+<sub>Deep learning for threat detection · Explainable AI (SHAP) · Predictive modeling</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 📄 ResumeAI
-SaaS platform built with **TypeScript + Next.js 14**, powered by a self-built NLP/ML service for smart resume analysis.
-
-`Next.js` `TypeScript` `NLP`
+**▸ ENGINEERING**<br/>
+<sub>Next.js · TypeScript · MERN · ML services in production · Flutter</sub>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🎓 Explainable Student-Satisfaction Modeling
-Interpretable ML research predicting student satisfaction — models that don't just predict, they **explain why**.
-
-`Interpretable ML` `Research`
-
-</td>
-<td width="50%" valign="top">
-
-### 📍 Local Service Finder
-A new build connecting people with nearby service providers. *Currently compiling...*
-
-`Full-Stack` `In Progress`
+**▸ ROLES**<br/>
+<sub>MSc (Research) in AI · Graduate Research Assistant · Lab Demonstrator, Software Engineering</sub>
 
 </td>
 </tr>
 </table>
 
-## `◢ 03 // ARSENAL`
+<img src="./assets/divider.svg" width="100%"/>
+
+### `⟢ 02` &nbsp;SELECTED WORK
+
+| &nbsp; | Project | Domain | Core Stack | Status |
+|:--:|:--|:--|:--|:--:|
+| `01` | **AI Phishing Detection System** — URL feature-extraction pipeline + real-time Chrome extension that flags threats before the click | Cybersecurity · DL | Python · ML · Chrome Ext | ![](https://img.shields.io/badge/-ACTIVE-3dffa8?style=flat-square) |
+| `02` | **ResumeAI** — SaaS platform with a self-built NLP/ML service for intelligent resume analysis | NLP · SaaS | Next.js 14 · TypeScript | ![](https://img.shields.io/badge/-ACTIVE-3dffa8?style=flat-square) |
+| `03` | **Explainable Student-Satisfaction Modeling** — interpretable ML for predicting satisfaction, with transparent feature attribution | Interpretable ML | Python · scikit-learn · SHAP | ![](https://img.shields.io/badge/-RESEARCH-9b7bff?style=flat-square) |
+| `04` | **Local Service Finder** — platform connecting people with nearby service providers | Full-Stack | MERN | ![](https://img.shields.io/badge/-BUILDING-5ef2ff?style=flat-square) |
+
+<img src="./assets/divider.svg" width="100%"/>
+
+### `⟢ 03` &nbsp;TECHNOLOGY MATRIX
 
 <div align="center">
 
-**⟨ AI / ML ⟩**<br/>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda&theme=dark" />
+<sub><code>AI · ML</code></sub><br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda&theme=dark&perline=12"/>
 
-**⟨ WEB / FULL-STACK ⟩**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,nodejs,express,mongodb,postgres,prisma,graphql&theme=dark" />
+<sub><code>FULL-STACK</code></sub><br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,nodejs,express,mongodb,postgres,prisma,graphql&theme=dark&perline=12"/>
 
-**⟨ MOBILE · CLOUD · TOOLS ⟩**<br/>
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,vercel,docker,git,github,linux,vscode,figma&theme=dark" />
+<sub><code>MOBILE · CLOUD · TOOLING</code></sub><br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,vercel,docker,git,linux,vscode,figma&theme=dark&perline=12"/>
 
 </div>
 
-## `◢ 04 // TELEMETRY`
+<img src="./assets/divider.svg" width="100%"/>
+
+### `⟢ 04` &nbsp;TELEMETRY
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rakib38324&show_icons=true&hide_border=true&bg_color=0d0221&title_color=00f5d4&icon_color=7b2ff7&text_color=e0fbfc&ring_color=00f5d4&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakib38324&layout=compact&hide_border=true&bg_color=0d0221&title_color=00f5d4&text_color=e0fbfc&langs_count=8" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=rakib38324&show_icons=true&hide_border=true&bg_color=04050d&title_color=5ef2ff&icon_color=9b7bff&text_color=c9d4f0&ring_color=5ef2ff&rank_icon=github&custom_title=SYSTEM%20METRICS"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakib38324&layout=compact&hide_border=true&bg_color=04050d&title_color=5ef2ff&text_color=c9d4f0&langs_count=6&custom_title=LANGUAGE%20DISTRIBUTION"/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=rakib38324&hide_border=true&background=0D0221&ring=00F5D4&fire=7B2FF7&currStreakLabel=00F5D4&sideLabels=E0FBFC&currStreakNum=E0FBFC&sideNums=E0FBFC&dates=8D99AE" />
+<img width="82%" src="https://streak-stats.demolab.com?user=rakib38324&hide_border=true&background=04050D&ring=5EF2FF&fire=9B7BFF&currStreakLabel=5EF2FF&sideLabels=C9D4F0&currStreakNum=E6FBFF&sideNums=E6FBFF&dates=7D8BB0&stroke=1A2240"/>
 
 </div>
 
-## `◢ 05 // SYSTEM LOG`
+<img src="./assets/divider.svg" width="100%"/>
 
-```diff
-+ [ONLINE]   Researching deep learning for cybersecurity @ UNIMAS ML Lab
-+ [ONLINE]   Building explainable models that humans can trust
-+ [ONLINE]   Teaching Flutter mobile development to the next wave of engineers
-! [LOADING]  Postgres · Prisma · GraphQL · new AI tooling
-- [OFFLINE]  Black-box models with no explanation
+### `⟢ 05` &nbsp;CHANNEL OPEN
+
+```yaml
+open_to   : research collaboration · PhD opportunities · full-stack & AI engagements
+ask_about : explainable AI · ML for security · Next.js / MERN architecture
+reach     : aminul.rakib22@gmail.com
 ```
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=1000&color=7B2FF7&center=true&vCenter=true&width=600&lines=%2F%2F+thanks+for+visiting+%E2%80%94+connection+terminated+gracefully;%2F%2F+let's+build+the+future+together+%F0%9F%9A%80" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00f5d4,50:2d00f7,100:0d0221" width="100%"/>
+<img src="./assets/footer.svg" width="100%"/>
