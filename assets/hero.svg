@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#04050d"/><stop offset="0.6" stop-color="#070b1f"/><stop offset="1" stop-color="#0b0624"/>
+  </linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e6fbff"/><stop offset="0.55" stop-color="#5ef2ff"/><stop offset="1" stop-color="#9b7bff"/>
+  </linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5ef2ff" stop-opacity="0"/><stop offset="0.5" stop-color="#5ef2ff" stop-opacity="0.18"/><stop offset="1" stop-color="#5ef2ff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#5ef2ff" stop-opacity="0.35"/><stop offset="1" stop-color="#5ef2ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.7"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#5ef2ff" opacity="0.12"/>
+  </pattern>
+  <clipPath id="floor"><rect x="0" y="300" width="1200" height="120"/></clipPath>
+  <clipPath id="frame"><rect x="0" y="0" width="1200" height="420" rx="18"/></clipPath>
+  <style>
+    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .spin{transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}
+    .spinr{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite reverse}
+    .spinf{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .scan{animation:scan 6s ease-in-out infinite}
+    @keyframes scan{0%{transform:translateX(-400px)}100%{transform:translateX(1300px)}}
+    .grid{animation:grid 2.4s linear infinite}
+    @keyframes grid{from{transform:translateY(0)}to{transform:translateY(24px)}}
+    .blink{animation:blink 1.2s steps(2,start) infinite}
+    @keyframes blink{to{visibility:hidden}}
+    .pulse{animation:pulse 2.6s ease-in-out infinite}
+    .d1{animation-delay:.4s}.d2{animation-delay:.9s}.d3{animation-delay:1.4s}.d4{animation-delay:1.9s}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    .flow{stroke-dasharray:6 10;animation:flow 1.6s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-32}}
+    .fade{opacity:0;animation:fade 1.2s ease-out forwards}
+    .f2{animation-delay:.3s}.f3{animation-delay:.6s}.f4{animation-delay:.9s}
+    @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  </style>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+
+  <!-- perspective floor -->
+  <g clip-path="url(#floor)" stroke="#5ef2ff" stroke-opacity="0.22" stroke-width="1">
+    <g class="grid">
+      <line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="324" x2="1200" y2="324"/>
+      <line x1="0" y1="348" x2="1200" y2="348"/><line x1="0" y1="372" x2="1200" y2="372"/>
+      <line x1="0" y1="396" x2="1200" y2="396"/><line x1="0" y1="420" x2="1200" y2="420"/>
+      <line x1="0" y1="276" x2="1200" y2="276"/>
+    </g>
+    <path d="M600 300 L-600 420 M600 300 L-200 420 M600 300 L200 420 M600 300 L400 420 M600 300 L600 420 M600 300 L800 420 M600 300 L1000 420 M600 300 L1400 420 M600 300 L1800 420"/>
+  </g>
+  <rect y="290" width="1200" height="40" fill="#04050d" opacity="0.55"/>
+
+  <!-- top HUD bar -->
+  <g class="mono" font-size="12" fill="#7d8bb0" letter-spacing="2">
+    <circle cx="44" cy="38" r="4" fill="#3dffa8" class="blink"/>
+    <text x="58" y="42">SYS://RAKIB.AI</text>
+    <text x="230" y="42">NODE 38324</text>
+    <text x="380" y="42">UNIMAS · ML RESEARCH LAB</text>
+    <text x="1156" y="42" text-anchor="end">BUILD 2026.12 · STATUS <tspan fill="#3dffa8">ONLINE</tspan></text>
+  </g>
+  <line x1="36" y1="58" x2="1164" y2="58" stroke="#5ef2ff" stroke-opacity="0.15"/>
+
+  <!-- identity block -->
+  <g class="fade">
+    <text x="64" y="118" class="mono" font-size="13" fill="#5ef2ff" letter-spacing="3">[ IDENTITY // 0x52414B4942 ]</text>
+  </g>
+  <g class="fade f2">
+    <text x="62" y="178" class="sans" font-size="50" font-weight="800" fill="url(#name)" letter-spacing="1">MD. AMINUL ISLAM RAKIB</text>
+  </g>
+  <g class="fade f3">
+    <text x="64" y="218" class="sans" font-size="20" font-weight="600" fill="#e6ecff" letter-spacing="4">AI RESEARCHER  ·  FULL-STACK ENGINEER</text>
+    <text x="64" y="250" class="mono" font-size="15" fill="#8f9bc2">Deep Learning × Cybersecurity  ⟡  Interpretable Machine Learning</text>
+  </g>
+  <g class="fade f4 mono" font-size="12" letter-spacing="1.5">
+    <rect x="64" y="272" width="148" height="28" rx="4" fill="#5ef2ff" fill-opacity="0.08" stroke="#5ef2ff" stroke-opacity="0.5"/>
+    <text x="138" y="290" text-anchor="middle" fill="#5ef2ff">MSc AI · UNIMAS</text>
+    <rect x="222" y="272" width="178" height="28" rx="4" fill="#9b7bff" fill-opacity="0.08" stroke="#9b7bff" stroke-opacity="0.5"/>
+    <text x="311" y="290" text-anchor="middle" fill="#b9a6ff">RESEARCH ASSISTANT</text>
+    <rect x="410" y="272" width="200" height="28" rx="4" fill="#3dffa8" fill-opacity="0.08" stroke="#3dffa8" stroke-opacity="0.5"/>
+    <text x="510" y="290" text-anchor="middle" fill="#3dffa8">OPEN TO COLLABORATION</text>
+  </g>
+
+  <!-- neural core -->
+  <g transform="translate(950 205)">
+    <circle r="150" fill="url(#glow)"/>
+    <circle r="128" fill="none" stroke="#5ef2ff" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 6" class="spin"/>
+    <circle r="112" fill="none" stroke="#9b7bff" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="60 24 8 24" class="spinr"/>
+    <circle r="92" fill="none" stroke="#5ef2ff" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="140 438" class="spinf"/>
+    <g stroke="#5ef2ff" stroke-opacity="0.45" stroke-width="1.2" fill="none">
+      <path class="flow" d="M-60 -40 L0 -55 L60 -40 M-60 -40 L0 0 L60 -40 M-60 40 L0 0 L60 40 M-60 40 L0 55 L60 40 M-60 -40 L-60 40 M60 -40 L60 40 M0 -55 L0 55"/>
+    </g>
+    <g fill="#e6fbff">
+      <circle cx="-60" cy="-40" r="5" class="pulse"/><circle cx="60" cy="-40" r="5" class="pulse d1"/>
+      <circle cx="-60" cy="40" r="5" class="pulse d2"/><circle cx="60" cy="40" r="5" class="pulse d3"/>
+      <circle cx="0" cy="-55" r="4" class="pulse d4"/><circle cx="0" cy="55" r="4" class="pulse d1"/>
+      <circle cx="0" cy="0" r="9" fill="#5ef2ff" class="pulse"/>
+    </g>
+    <text y="150" text-anchor="middle" class="mono" font-size="11" fill="#7d8bb0" letter-spacing="3">NEURAL CORE · ACTIVE</text>
+  </g>
+
+  <!-- HUD corners -->
+  <g stroke="#5ef2ff" stroke-width="2" fill="none" stroke-opacity="0.8">
+    <path d="M20 44 V20 H44"/><path d="M1156 20 H1180 V44"/><path d="M20 376 V400 H44"/><path d="M1156 400 H1180 V376"/>
+  </g>
+
+  <!-- sweep -->
+  <rect class="scan" x="0" y="0" width="320" height="420" fill="url(#scan)"/>
+  <rect width="1200" height="420" fill="url(#vig)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="419" rx="18" fill="none" stroke="#5ef2ff" stroke-opacity="0.25"/>
+</svg>
