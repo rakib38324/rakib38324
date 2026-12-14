@@ -1,156 +1,116 @@
-
-<a href="https://www.linkedin.com/in/aminulislamrakib3832">
-   <img src="https://raw.githubusercontent.com/rakib38324/rakib38324/main/images/MD. Aminul Islam Rakib (2).gif" alt="">
-</a>
+<!-- ═══════════════════ SYSTEM BOOT ═══════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d0221,50:2d00f7,100:00f5d4&text=MD.%20AMINUL%20ISLAM%20RAKIB&fontColor=e0fbfc&fontSize=42&fontAlignY=36&desc=%E2%9F%A8%20AI%20Researcher%20%C2%B7%20Full-Stack%20Engineer%20%C2%B7%20Builder%20of%20Intelligent%20Systems%20%E2%9F%A9&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
-# 👋 Hey, I'm MD. Aminul Islam Rakib
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=2800&pause=700&color=00F5D4&center=true&vCenter=true&width=760&lines=%3E+INITIALIZING+NEURAL+INTERFACE...;%3E+Deep+Learning+for+Cybersecurity;%3E+Interpretable+ML+%C2%B7+Explainable+Predictions;%3E+Full-Stack+%7C+Next.js+%7C+MERN+%7C+Flutter;%3E+STATUS%3A+ONLINE+%E2%96%88" alt="Typing SVG"/></a>
 
-### Full Stack Software Engineer • AI Researcher • Master's Student @ UNIMAS
-
-<p>
-Building scalable web applications, AI-powered systems, and research-driven software solutions.
-</p>
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/aminulislamrakib3832">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://aminulislamrakib-coral.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-
-<a href="mailto:aminul.rakib22@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-</p>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+Software+Engineer;AI+Researcher;Next.js+Developer;Machine+Learning+Enthusiast;Always+Learning+New+Technologies" />
+<a href="https://www.linkedin.com/in/aminulislamrakib3832"><img src="https://img.shields.io/badge/LINKEDIN-0d0221?style=for-the-badge&logo=linkedin&logoColor=00f5d4&labelColor=0d0221"/></a>
+<a href="https://aminulislamrakib-coral.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0d0221?style=for-the-badge&logo=vercel&logoColor=00f5d4&labelColor=0d0221"/></a>
+<a href="mailto:aminul.rakib22@gmail.com"><img src="https://img.shields.io/badge/TRANSMIT_SIGNAL-0d0221?style=for-the-badge&logo=gmail&logoColor=00f5d4&labelColor=0d0221"/></a>
+<img src="https://komarev.com/ghpvc/?username=rakib38324&label=VISITORS%20LOGGED&color=2d00f7&style=for-the-badge&labelColor=0d0221"/>
 
 </div>
-
-## :chart_with_upwards_trend: Current Stats
-
-<br />
-
-<p align="center">
-   <a href="https://git.io/streak-stats"><img width="70%"
-         src="https://streak-stats.demolab.com?user=rakib38324&theme=neon-blurange&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&card_width=494"
-         alt="GitHub Streak" /></a>
-</p>
-
-
-
-- 🌱 I’m currently exploring Postgres, Prisma, SQL, and GraphQL.
-- 💬 Ask me about web development.
-- 😄 Pronouns: He/Him
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mdabdullah323&label=Profile%20views&color=0e75b6&style=flat" alt="rakib38324" /> </p>
-
-  
-
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/aminulislamrakib3832">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:aminul.rakib22@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/rakib38324">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
-
-## :computer: Technologies that I know
-<br>
-<p align="center">
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/HTML.png" alt="HTML" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/css.png" alt="CSS" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/JavaScript.png" alt="JavaScript" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/typescript.png" width="60" height="60" alt="TypeScript" /> 
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/react.png" alt="ReactJs" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/nextjs.jpg" width="60" height="60" alt="NextJs" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/Redux (1).png" width="60" height="60" alt="Redux" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/tailwind.png" alt="TailwindCSS" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/Bootsrap.png" alt="Bootstrap" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="60" height="60" alt="NodeJs" />
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/express.png" alt="ExpressJs"/> 
-<img src="https://github.com/rakib38324/rakib38324/blob/main/images/icons/pngwing.com.png" width="60" height="60" alt="MongoDB" /> 
-</p><br/>
-
-
-## :computer: Usages Tools :
-<p align="center">
-<a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img
-                src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg"
-                alt="android" width="40" height="40" /> </a> <a href="https://getbootstrap.com" target="_blank"
-        rel="noreferrer">
-        <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40" /> </a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img
-                src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40"
-                height="40" /> </a>
-<a href="https://firebase.google.com" target="_blank" rel="noreferrer"> <img
-                src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40"
-                height="40" /> </a>
-<a href="https://github.com/" target="_blank" rel="noreferrer"> <img
-                src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40"
-                height="40" /> </a>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux"
-        width="40" height="40" /> </a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40"
-                height="40" /> </a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg"
-                alt="photoshop" width="40" height="40" /> </a>
-
-</p>
-
-
-
-## :mailbox: Feel free to explore my repositories and contributions!
-
-<div width="100%" style="display: flex; justify-content: center; align-items: center; ">
- <p> <a href="https://github.com/rakib38324"><img  width="100%"
-         src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakib38324&theme=blue_green" alt="Profile Details"></a> </p>
-
-</div>
-
-
-
-<div align="left">
- <img align="left" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=rakib38324&theme=blue_green" alt="Rakib" />
-  </p>
-<br>
-</div>
-
-
-
-
-
-<div align="right">
-   <img align="right" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rakib38324&theme=blue_green" />
-</div>
-
-
-
 
 <br/>
-<p align="center"> 
-  <a href="https://github.com/rakib38324">
-    <img src="https://github-profile-trophy.vercel.app/?username=rakib38324" alt="rakib" />
-  </a> 
-</p>
 
+## `◢ 01 // WHOAMI`
 
+```ts
+const rakib = {
+  designation : "MSc (Research) in Artificial Intelligence — UNIMAS",
+  role        : ["Graduate Research Assistant @ Machine Learning Research Lab",
+                 "Lab Demonstrator — Software Engineering Lab (Flutter)",
+                 "Full-Stack Software Engineer"],
+  research    : ["Deep learning for cybersecurity", "Interpretable ML for predictive modeling"],
+  stack       : { web: "Next.js · React · Node · Express · MongoDB · Postgres",
+                  ai : "Python · PyTorch · scikit-learn · SHAP" },
+  mission     : "Make intelligent systems that are useful, secure — and explainable.",
+  status      : "🟢 open to research collaborations & PhD opportunities",
+};
+```
 
+## `◢ 02 // ACTIVE MISSIONS`
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### 🛡️ Phishing Detection System
+AI-powered phishing detector with a URL feature-extraction pipeline and a real-time **Chrome extension** that flags threats before you click.
+
+`Deep Learning` `Cybersecurity` `Chrome Ext`
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 ResumeAI
+SaaS platform built with **TypeScript + Next.js 14**, powered by a self-built NLP/ML service for smart resume analysis.
+
+`Next.js` `TypeScript` `NLP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Explainable Student-Satisfaction Modeling
+Interpretable ML research predicting student satisfaction — models that don't just predict, they **explain why**.
+
+`Interpretable ML` `Research`
+
+</td>
+<td width="50%" valign="top">
+
+### 📍 Local Service Finder
+A new build connecting people with nearby service providers. *Currently compiling...*
+
+`Full-Stack` `In Progress`
+
+</td>
+</tr>
+</table>
+
+## `◢ 03 // ARSENAL`
+
+<div align="center">
+
+**⟨ AI / ML ⟩**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda&theme=dark" />
+
+**⟨ WEB / FULL-STACK ⟩**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,nodejs,express,mongodb,postgres,prisma,graphql&theme=dark" />
+
+**⟨ MOBILE · CLOUD · TOOLS ⟩**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,vercel,docker,git,github,linux,vscode,figma&theme=dark" />
+
+</div>
+
+## `◢ 04 // TELEMETRY`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rakib38324&show_icons=true&hide_border=true&bg_color=0d0221&title_color=00f5d4&icon_color=7b2ff7&text_color=e0fbfc&ring_color=00f5d4&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakib38324&layout=compact&hide_border=true&bg_color=0d0221&title_color=00f5d4&text_color=e0fbfc&langs_count=8" />
+
+<img width="80%" src="https://streak-stats.demolab.com?user=rakib38324&hide_border=true&background=0D0221&ring=00F5D4&fire=7B2FF7&currStreakLabel=00F5D4&sideLabels=E0FBFC&currStreakNum=E0FBFC&sideNums=E0FBFC&dates=8D99AE" />
+
+</div>
+
+## `◢ 05 // SYSTEM LOG`
+
+```diff
++ [ONLINE]   Researching deep learning for cybersecurity @ UNIMAS ML Lab
++ [ONLINE]   Building explainable models that humans can trust
++ [ONLINE]   Teaching Flutter mobile development to the next wave of engineers
+! [LOADING]  Postgres · Prisma · GraphQL · new AI tooling
+- [OFFLINE]  Black-box models with no explanation
+```
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=1000&color=7B2FF7&center=true&vCenter=true&width=600&lines=%2F%2F+thanks+for+visiting+%E2%80%94+connection+terminated+gracefully;%2F%2F+let's+build+the+future+together+%F0%9F%9A%80" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00f5d4,50:2d00f7,100:0d0221" width="100%"/>
