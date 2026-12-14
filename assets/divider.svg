@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+<defs>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#5ef2ff" stop-opacity="0"/><stop offset=".5" stop-color="#5ef2ff" stop-opacity=".45"/><stop offset="1" stop-color="#9b7bff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="p"><stop offset="0" stop-color="#e6fbff"/><stop offset=".4" stop-color="#5ef2ff" stop-opacity=".8"/><stop offset="1" stop-color="#5ef2ff" stop-opacity="0"/></radialGradient>
+  <style>.m{animation:m 4s ease-in-out infinite}@keyframes m{from{transform:translateX(-60px)}to{transform:translateX(1260px)}}</style>
+</defs>
+<rect x="0" y="11.5" width="1200" height="1" fill="url(#l)"/>
+<g fill="#5ef2ff" opacity=".7"><rect x="596" y="8" width="8" height="8" transform="rotate(45 600 12)"/></g>
+<ellipse class="m" cx="0" cy="12" rx="50" ry="3" fill="url(#p)"/>
+</svg>
